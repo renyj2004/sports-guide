@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>材料填写说明 · 北京产权交易所</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <svg width="50" height="50" viewBox="0 0 56 56" aria-hidden="true">
+        <circle fill="#ce0005" cx="28" cy="28" r="27.5"/>
+        <path fill="white" d="M16 26.8 28 15l4 4C43 15 53 18 55.8 25.5 51 20.7 43.5 20.5 36 23l4 3.8ZM40 29.2 28 41l-4-4C13 41 3 38 .2 30.5 5 35.3 12.5 35.5 20 33l-4-3.8Z"/>
+      </svg>
+      <div>北京产权交易所<small lang="en">China Beijing Equity Exchange</small></div>
+    </div>
+    <nav aria-label="业务栏目"><a href="#z/1" id="z">摘牌</a><a href="#g/1" id="g">挂牌</a></nav>
+    <a id="download" download><span data-icon="download"></span><span>下载<span class="long">填写说明</span><span class="short"> PDF</span></span></a>
+  </div>
+</header>
+<div class="banner">
+  <div class="wrap">
+    <img class="city" src="skyline.png" alt="">
+    <div class="intro"><h1></h1><div class="meta"><span>体育无形资产交易</span><span id="count"></span></div></div>
+  </div>
+  <svg class="tracks" viewBox="0 0 1440 175" preserveAspectRatio="none" aria-hidden="true"></svg>
+</div>
+<main class="wrap">
+  <aside>
+    <button id="directory" aria-expanded="true" aria-controls="list"><span data-icon="list"></span>材料目录<span class="position"></span><span data-icon="down"></span></button>
+    <div id="list"></div>
+  </aside>
+  <article>
+    <div class="headline">
+      <h2 id="material"></h2>
+      <div class="pager">
+        <button aria-label="上一页" title="上一页" id="prev" data-icon="left"></button>
+        <output aria-live="polite"></output>
+        <button aria-label="下一页" title="下一页" id="next" data-icon="right"></button>
+      </div>
+    </div>
+    <div id="sections" aria-label="申请书分节"></div>
+    <div class="read">
+      <section>
+        <h3><span data-icon="edit"></span>填写要点</h3>
+        <div id="points"></div>
+      </section>
+      <section class="example">
+        <h3><span data-icon="picture"></span>材料示例<button id="enlarge"><span data-icon="expand"></span>放大查看</button></h3>
+        <div id="samples"></div>
+      </section>
+    </div>
+  </article>
+</main>
+<dialog aria-labelledby="previewtitle">
+  <div class="tools">
+    <b id="previewtitle"></b>
+    <button id="minus" aria-label="缩小" data-icon="minus"></button>
+    <button id="reset" title="恢复初始大小"></button>
+    <button id="plus" aria-label="放大" data-icon="plus"></button>
+    <button id="close" aria-label="关闭" data-icon="close" autofocus></button>
+  </div>
+  <div class="viewport" tabindex="0"><div class="sheets"></div></div>
+</dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
