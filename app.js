@@ -27,13 +27,13 @@ let lastKey='';
 function render(){
  if(dialog.open)dialog.close();
  const match=location.hash.match(/^#([zg])\/(\d+)$/);
- key=match?match[1]:'z';
+ key=match?match[1]:'g';
  const {name,items}=guide[key];
  pages=items.flatMap((item,i)=>item.sections.map((section,j)=>({item,i,j,section})));
  page=match?Math.min(pages.length,Math.max(1,+match[2])):1;
  const {item,i,j,section:s}=pages[page-1];
  const title=name+'材料填写说明';
- document.title=title+' · '+item.title+' | 北京产权交易所';
+ document.title=title+' · '+item.title+' | 北交所体育产业资源交易平台';
  $('h1').textContent=title;
  $('#count').textContent='共 '+items.length+' 项材料';
  $('.position').textContent='第 '+(i+1)+' 项 / 共 '+items.length+' 项';
